@@ -9,6 +9,7 @@ import {
   formatMADCompact,
   formatStockQty,
 } from '../utils/calculations';
+import { nativeCopyText, triggerHaptic } from '../utils/nativeBridge';
 
 interface PromosBundlesScreenProps {
   promos: PromoBundle[];
@@ -52,12 +53,9 @@ export function PromosBundlesScreen({
   const handleCopyPost = async (promo: PromoBundle) => {
     const metrics = calculatePromoMetrics(promo, packs, stockItems, getSimCount(promo.id));
     const text = buildPromoInstagramPost(promo, metrics, language);
-    try {
-      await navigator.clipboard.writeText(text);
-      onShowToast(`${t.copiedToast}: ${promo.name} IG Post`);
-    } catch {
-      onShowToast(`${t.copiedToast}: ${promo.name} IG Post`);
-    }
+    await nativeCopyText(text);
+    void triggerHaptic('light');
+    onShowToast(`${t.copiedToast}: ${promo.name} IG Post`);
   };
 
   return (

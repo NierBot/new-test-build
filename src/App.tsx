@@ -26,6 +26,11 @@ import { PromosBundlesScreen } from './screens/PromosBundlesScreen';
 import { PopularityScreen } from './screens/PopularityScreen';
 import { StockHistoryScreen } from './screens/StockHistoryScreen';
 import {
+  nativeExportBackup,
+  syncNativeStatusBar,
+  triggerHaptic,
+} from './utils/nativeBridge';
+import {
   AddPackIngredientModal,
   LowStockNotificationsModal,
   ManualLedgerModal,
@@ -107,6 +112,7 @@ export default function App() {
     }
     root.dir = state.settings.language === 'AR' ? 'rtl' : 'ltr';
     root.lang = state.settings.language.toLowerCase();
+    void syncNativeStatusBar(state.settings.theme);
   }, [state.settings.theme, state.settings.language]);
 
   const showToast = (msg: string) => {
@@ -210,6 +216,7 @@ export default function App() {
   };
 
   const handleToggleOrderStage = (orderId: string, stage: keyof OrderStages) => {
+    void triggerHaptic('light');
     setState((prev) => ({
       ...prev,
       orders: prev.orders.map((o) =>
@@ -223,6 +230,7 @@ export default function App() {
   const handleToggleOrderStockDeduction = (orderId: string) => {
     const order = state.orders.find((o) => o.id === orderId);
     if (!order) return;
+    void triggerHaptic('medium');
     const direction = order.stockDeducted ? 'restore' : 'deduct';
 
     setState((prev) => {
@@ -440,16 +448,9 @@ export default function App() {
   };
 
   const handleExportJson = () => {
-    const blob = new Blob([JSON.stringify(state, null, 2)], {
-      type: 'application/json',
-    });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `wardas-granola-backup-${new Date().toISOString().slice(0, 10)}.json`;
-    a.click();
-    URL.revokeObjectURL(url);
-    showToast('JSON backup downloaded');
+    const filename = `wardas-granola-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    void nativeExportBackup(filename, JSON.stringify(state, null, 2));
+    showToast('JSON backup ready');
   };
 
   const handleImportJson = async (file: File) => {

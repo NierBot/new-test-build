@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import type { LanguageCode, Order, OrderStages } from '../types';
 import { ResilientImage } from '../components/ResilientImage';
 import { IMAGES, buildOrderInstagramDM, formatMADCompact } from '../utils/calculations';
+import { nativeCopyText, triggerHaptic } from '../utils/nativeBridge';
 
 type OrderFilter = 'all' | 'in_progress' | 'baking' | 'unpaid' | 'completed';
 
@@ -52,12 +53,9 @@ export function OrdersScreen({
 
   const handleCopyDM = async (order: Order) => {
     const dm = buildOrderInstagramDM(order, language);
-    try {
-      await navigator.clipboard.writeText(dm);
-      onShowToast(`${t.copiedToast}: ${order.orderNumber} IG DM`);
-    } catch {
-      onShowToast(`${t.copiedToast}: ${order.orderNumber} IG DM`);
-    }
+    await nativeCopyText(dm);
+    void triggerHaptic('light');
+    onShowToast(`${t.copiedToast}: ${order.orderNumber} IG DM`);
   };
 
   const tabs: Array<{ id: OrderFilter; label: string }> = [

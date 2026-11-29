@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Warda\'s Crunshy Granola</string>
+    <string name="title_activity_main">Warda\'s Crunshy Granola</string>
+    <string name="package_name">com.wardasgranola.app</string>
+    <string name="custom_url_scheme">com.wardasgranola.app</string>
+</resources>

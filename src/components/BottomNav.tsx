@@ -49,7 +49,7 @@ export function BottomNav({
   return (
     <nav
       aria-label="Primary navigation"
-      className="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-light-surface-container-lowest/95 dark:bg-dark-surface-container/95 backdrop-blur-md border-t border-light-outline-variant/80 dark:border-dark-outline-variant px-2 py-1.5"
+      className="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-light-surface-container-lowest/95 dark:bg-dark-surface-container/95 backdrop-blur-md border-t border-light-outline-variant/80 dark:border-dark-outline-variant px-2 pt-1.5 pb-[max(6px,env(safe-area-inset-bottom))]"
     >
       <ul className="grid grid-cols-5 items-center max-w-md mx-auto">
         {tabs.map((tab) => (
