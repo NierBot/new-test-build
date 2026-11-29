@@ -1,0 +1,6 @@
+{
+  "name": "Warda's Crunshy Granola",
+  "description": "Artisanal granola kitchen operations, orders, stock inventory, pack cost calculator, promo bundles, and profit ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

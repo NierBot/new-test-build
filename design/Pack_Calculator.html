@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pack Calculator — Warda&#39;s Crunshy Granola</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="81585da6b36a52eb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'espresso': '#291C0E',
+        'roasted-cocoa': '#6E473B',
+        'toasted-almond': '#A78D78',
+        'warm-oat': '#BEB5A9',
+        'oat-cream': '#E1D4C2',
+        'light-primary': '#0C0400',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#291C0E',
+        'light-on-primary-container': '#97836F',
+        'light-secondary': '#7D5448',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFC8B8',
+        'light-on-secondary-container': '#7A5245',
+        'light-tertiary': '#0C0400',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#2B1B0C',
+        'light-on-tertiary-container': '#9B816D',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F2',
+        'light-on-background': '#1F1B13',
+        'light-surface': '#FFF8F2',
+        'light-surface-dim': '#E2D9CC',
+        'light-surface-bright': '#FFF8F2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FDF2E5',
+        'light-surface-container': '#F7ECDF',
+        'light-surface-container-high': '#F1E7DA',
+        'light-surface-container-highest': '#EBE1D4',
+        'light-on-surface': '#1F1B13',
+        'light-surface-variant': '#EDE0D6',
+        'light-on-surface-variant': '#4E453E',
+        'light-outline': '#7F756D',
+        'light-outline-variant': '#D1C4BA',
+        'light-inverse-surface': '#353027',
+        'light-inverse-on-surface': '#FAEFE2',
+        'light-inverse-primary': '#DAC2AD',
+        'light-success': '#106D34',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#9FF6AE',
+        'light-on-success-container': '#00210A',
+        'light-warning': '#9B4500',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDBCA',
+        'light-on-warning-container': '#331200',
+        'dark-primary': '#DAC2AD',
+        'dark-on-primary': '#3C2E1E',
+        'dark-primary-container': '#291C0E',
+        'dark-on-primary-container': '#97836F',
+        'dark-secondary': '#F0BAAB',
+        'dark-on-secondary': '#49281D',
+        'dark-secondary-container': '#633D32',
+        'dark-on-secondary-container': '#DDA99A',
+        'dark-tertiary': '#DEC1AA',
+        'dark-on-tertiary': '#3F2D1D',
+        'dark-tertiary-container': '#2B1B0C',
+        'dark-on-tertiary-container': '#9B816D',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#17130B',
+        'dark-on-background': '#EBE1D4',
+        'dark-surface': '#17130B',
+        'dark-surface-dim': '#17130B',
+        'dark-surface-bright': '#3E3830',
+        'dark-surface-container-lowest': '#120E07',
+        'dark-surface-container-low': '#1F1B13',
+        'dark-surface-container': '#241F17',
+        'dark-surface-container-high': '#2E2921',
+        'dark-surface-container-highest': '#39342B',
+        'dark-on-surface': '#EBE1D4',
+        'dark-surface-variant': '#4E453E',
+        'dark-on-surface-variant': '#D1C4BA',
+        'dark-outline': '#9A8F86',
+        'dark-outline-variant': '#4E453E',
+        'dark-inverse-surface': '#EBE1D4',
+        'dark-inverse-on-surface': '#353027',
+        'dark-inverse-primary': '#6D5B49',
+        'dark-success': '#84D994',
+        'dark-on-success': '#003917',
+        'dark-success-container': '#005224',
+        'dark-on-success-container': '#9FF6AE',
+        'dark-warning': '#FFB68E',
+        'dark-on-warning': '#532200',
+        'dark-warning-container': '#763300',
+        'dark-on-warning-container': '#FFDBCA',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Recursive"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Recursive"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&amp;family=Recursive:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-surface dark:bg-dark-surface relative flex flex-col">
+
+    <!-- Contextual Task-Flow Header (Back button, title, New/Edit/Delete pack actions) -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <a href="#more" aria-label="Back to More" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant/60 text-espresso shrink-0">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+        </a>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-espresso dark:text-dark-on-surface truncate">Pack Calculator</h1>
+      </div>
+      <div class="flex items-center gap-gutter-xs shrink-0">
+        <button type="button" aria-label="Add new pack formula" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary font-label text-label-sm whitespace-nowrap">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+          <span data-design-text-token="label-sm">New Pack</span>
+        </button>
+        <button type="button" aria-label="Delete selected pack formula" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant/60 text-light-error">
+          <span class="material-symbols-outlined text-[18px]">delete</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="flex-1 px-page-margin pb-gutter-xl flex flex-col gap-gutter-md">
+
+      <!-- Saved Pack Formulas Selector -->
+      <div role="tablist" aria-label="Saved pack formulas" class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs">
+        <button role="tab" aria-selected="true" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary font-label text-label-sm whitespace-nowrap shrink-0">Classic Honey (300g)</button>
+        <button role="tab" aria-selected="false" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/60 font-label text-label-sm whitespace-nowrap shrink-0">Cacao Nut (300g)</button>
+        <button role="tab" aria-selected="false" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/60 font-label text-label-sm whitespace-nowrap shrink-0">Maple Pecan (500g)</button>
+        <button role="tab" aria-selected="false" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/60 font-label text-label-sm whitespace-nowrap shrink-0">Family Jar (750g)</button>
+      </div>
+
+      <!-- Editable Pack Details, Selling Price & Overhead -->
+      <section aria-label="Pack formula and pricing" class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant/60 p-gutter-md flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDnoOR9rczdWNgu5xRwQISLZIR8TRbLtqvsT5TLBlQEfn6YZTM_ysKs0v67IbpoFzYOB6pPb3EDYgPXNByz0en63eumhjaUtzllXde2_xjgSepfEtKjNqkZSjq03fee7fLMi0HDaIRe1VXca-2Ag_3oUUhKnCURgKpLzHKXzZY_jRPo5zLR871RMc51-RDobODRF2e6NjuOqkCgQx1OUT_-JeUnBp4CrTzDSJuEYugdh-geRmPEu0_7LVfjyfs" alt="Classic Honey Almond" class="w-12 h-12 rounded-md object-cover border border-light-outline-variant/50 shrink-0" data-stitch-original-src="5122812351537865===../../images/granola_jar_product.jpg">
+            <div class="min-w-0">
+              <p data-design-text-token="title-md" class="font-title text-title-md text-espresso dark:text-dark-on-surface truncate">Classic Honey Almond</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">300g net • 4 components</p>
+            </div>
+          </div>
+          <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-oat-cream/70 text-espresso font-label text-label-sm whitespace-nowrap shrink-0">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">edit</span>
+            <span data-design-text-token="label-sm">Modify</span>
+          </button>
+        </header>
+
+        <!-- Editable Selling Price & Optional Overhead -->
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/40">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Selling Price (MAD)</span>
+            <input type="number" value="45.00" aria-label="Selling Price in MAD" class="w-full px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-md tabular-nums text-espresso focus:outline-none focus:ring-2 focus:ring-toasted-almond">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Overhead / Pack</span>
+            <input type="number" value="2.50" aria-label="Optional overhead per pack in MAD" class="w-full px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-md tabular-nums text-espresso focus:outline-none focus:ring-2 focus:ring-toasted-almond">
+          </label>
+        </div>
+
+        <!-- Quick Actions: Add to Order + Save Formula -->
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-xs px-gutter-md rounded-full bg-light-surface-container-low border border-light-outline-variant/60 text-espresso font-label text-label-sm whitespace-nowrap">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add_shopping_cart</span>
+            <span data-design-text-token="label-sm">Add to Order</span>
+          </button>
+          <button type="button" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-xs px-gutter-md rounded-full bg-oat-cream/70 text-espresso font-label text-label-sm whitespace-nowrap">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">save</span>
+            <span data-design-text-token="label-sm">Save Formula</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Batch Quantity Stepper + Simulate -->
+      <section aria-label="Batch simulation controls" class="flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm rounded-full bg-light-surface-container-low border border-light-outline-variant/60 px-gutter-md py-gutter-xs">
+          <button type="button" aria-label="Decrease packs" class="w-8 h-8 rounded-full flex items-center justify-center text-espresso font-title text-title-md">−</button>
+          <span data-design-text-token="title-md" class="font-title text-title-md tabular-nums px-gutter-sm text-espresso">5</span>
+          <button type="button" aria-label="Increase packs" class="w-8 h-8 rounded-full flex items-center justify-center text-espresso font-title text-title-md">+</button>
+        </div>
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="flex-1 py-gutter-sm px-gutter-lg rounded-full bg-light-primary-container text-light-on-primary font-label text-label-lg text-center whitespace-nowrap">
+          <span data-design-text-token="label-lg">Simulate 5 Packs</span>
+        </button>
+      </section>
+
+      <!-- Unit & Batch Profit Metrics (Based on Ingredient Cost Paid + Overhead) -->
+      <section aria-label="Simulation metrics" class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant/60 p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-espresso">Profit &amp; Cost Breakdown</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-warning-container text-light-on-warning-container whitespace-nowrap">Max buildable: 4</span>
+        </header>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Paid / Pack (Ingr + OH)</p>
+            <p data-design-text-token="title-md" class="font-title text-title-md tabular-nums text-light-on-surface">12.50 MAD</p>
+          </div>
+          <div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Net Profit / Pack</p>
+            <p data-design-text-token="title-md" class="font-title text-title-md tabular-nums text-light-success">32.50 MAD</p>
+          </div>
+          <div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Batch Paid (5 packs)</p>
+            <p data-design-text-token="title-md" class="font-title text-title-md tabular-nums text-light-on-surface">62.50 MAD</p>
+          </div>
+          <div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Batch Net Profit</p>
+            <p data-design-text-token="title-md" class="font-title text-title-md tabular-nums text-light-success">162.50 MAD</p>
+          </div>
+        </div>
+
+        <!-- Margin Bar -->
+        <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant/40">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Gross Margin (Sell 45 vs Paid 12.50)</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums text-light-success">72.2%</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+            <div class="h-full w-3/4 rounded-full bg-light-success"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Formula Ingredients, Supplier Packs & Leftover Breakdown -->
+      <section aria-label="Component leftover breakdown" class="flex flex-col gap-gutter-sm">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Ingredients &amp; Leftovers</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-warning">Limiting component: Rolled Oats</p>
+          </div>
+          <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant/60 text-espresso font-label text-label-sm whitespace-nowrap shrink-0">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-sm">Ingredient</span>
+          </button>
+        </header>
+
+        <div class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant/60 p-gutter-md flex flex-col gap-gutter-md">
+          <!-- Rolled Oats -->
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwgHKc9_-zjenJt5Mrp0IPaqFMasKlWiDxp4j97l0P_XaOwCs9MR4NisYVqVWCuWwmoCJOJMgud8-xuiyyqs_Uq7r-0s7vnvga2e7cQKoavOxpF0P7bqbkcjep6SvVl9RCAPqtsNd7gfv7ykG1jGV4eaC1kJEYbHC-BfQ5upSA-czY3gqNOQOjwaXmRypOyf4TxjfzsX28fdbTpumjUSe70DeAtLa9OEWWKcxBVT9PWJ1kJ5s" alt="Rolled Oats" class="w-9 h-9 rounded-sm object-cover shrink-0" data-stitch-original-src="25d02ee1f362920e===../../images/rolled_oats.jpg">
+              <div class="min-w-0">
+                <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface truncate">Rolled Oats (200 g/pack)</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Use 1.0 kg • 1 pack opened • 4.0 kg pack left</p>
+              </div>
+            </div>
+            <div class="text-right shrink-0">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-espresso whitespace-nowrap">12.00 MAD</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-light-warning whitespace-nowrap">-400 g short</p>
+            </div>
+          </div>
+
+          <hr class="border-light-outline-variant/40">
+
+          <!-- Wildflower Honey -->
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgE70Y7rzFvGkl4grZ7Dgbmj5JtDCpfbif5-0bywPpgwzd_36MW-jX_b_k9bEMF9pzxYdc4MMaHGEPZ2L6BxsTQeLeeIoKj0exs-tvpVGKNrTYeymPhHGf_PFfoiO79uNBtv3MTI8TUCWMpYz62S1QPIJLpCBpKKzdETFe5A-kA5703KJoSCYna58vcQZVQUs0MeVguYl0K78EBeEVzaHPP9Cq4XIHR5rfuno0niFjCsk" alt="Wildflower Honey" class="w-9 h-9 rounded-sm object-cover shrink-0" data-stitch-original-src="e2cd4b126c6bad03===../../images/raw_honey.jpg">
+              <div class="min-w-0">
+                <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface truncate">Wildflower Honey (50 g/pack)</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Use 250 g • 1 jar opened • 750 g jar left</p>
+              </div>
+            </div>
+            <div class="text-right shrink-0">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-espresso whitespace-nowrap">17.50 MAD</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-light-on-surface-variant whitespace-nowrap">600 g stock</p>
+            </div>
+          </div>
+
+          <hr class="border-light-outline-variant/40">
+
+          <!-- Roasted Almonds -->
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA4t_myUaozaILL8ORlCIolvF-vZ-tQJM76MsyyKxlDpQhydBp8L2j3o6f0srp3Q2jThYIjcKqo5_Ys1RUJD8GxYNopov4DwxE-OYrlgMZPczniWV-ZFsK8MpaMl-iGXUh_Uy_i9UzTITRbLA6daWQ4ra496oQKZqPxdA8z4ycnCVss3JdAG2dmd6KMV3XXKxGTVItQo0idBwuRh2M9qMBACbFEH0-IvdylDY85-gvdxA" alt="Roasted Almonds" class="w-9 h-9 rounded-sm object-cover shrink-0" data-stitch-original-src="d662f33f63e98a20===../../images/almonds.jpg">
+              <div class="min-w-0">
+                <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface truncate">Roasted Almonds (50 g/pack)</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Use 250 g • 1 bag opened • 750 g bag left</p>
+              </div>
+            </div>
+            <div class="text-right shrink-0">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-espresso whitespace-nowrap">16.50 MAD</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-light-on-surface-variant whitespace-nowrap">1.85 kg stock</p>
+            </div>
+          </div>
+
+          <hr class="border-light-outline-variant/40">
+
+          <!-- Kraft Granola Pouch -->
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7PYwHaDNqFskih-AFp_9vPSDoyeQD2tYKwuFU3dF1ElylV8P9flNT_2iwYKS-eWpV7xw3ZEKuyd3ohRW9U0Whj_SDwpPi6fDrlrEKh39O9g_d4TSCzakwSzFgHuI6PW2a--ieiKcofnJbyhyIus__k6ycnf33B5tKjqFOBqZnzRCZGVE7BDyBS1YG3hiOTvJnRoSGRZYWpA-Zx21KacKHxpvzheqzLGU8BW79JmzM6QUtJesa" alt="Kraft Granola Pouch" class="w-9 h-9 rounded-sm object-cover shrink-0" data-stitch-original-src="1271c9226ae6f8f8===../../images/granola_pouch.jpg">
+              <div class="min-w-0">
+                <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface truncate">Kraft Pouch (1 pc/pack)</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Use 5 pcs • 1 bundle • 95 pcs bundle left</p>
+              </div>
+            </div>
+            <div class="text-right shrink-0">
+              <p data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-espresso whitespace-nowrap">4.00 MAD</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums text-light-on-surface-variant whitespace-nowrap">57 pcs stock</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

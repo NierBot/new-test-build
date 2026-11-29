@@ -1,0 +1,141 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-espresso: #291C0E;
+  --color-roasted-cocoa: #6E473B;
+  --color-toasted-almond: #A78D78;
+  --color-warm-oat: #BEB5A9;
+  --color-oat-cream: #E1D4C2;
+
+  --color-light-primary: #0C0400;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #291C0E;
+  --color-light-on-primary-container: #97836F;
+  --color-light-secondary: #7D5448;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFC8B8;
+  --color-light-on-secondary-container: #7A5245;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFF8F2;
+  --color-light-on-background: #1F1B13;
+  --color-light-surface: #FFF8F2;
+  --color-light-surface-dim: #E2D9CC;
+  --color-light-surface-bright: #FFF8F2;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FDF2E5;
+  --color-light-surface-container: #F7ECDF;
+  --color-light-surface-container-high: #F1E7DA;
+  --color-light-surface-container-highest: #EBE1D4;
+  --color-light-on-surface: #1F1B13;
+  --color-light-surface-variant: #EDE0D6;
+  --color-light-on-surface-variant: #4E453E;
+  --color-light-outline: #7F756D;
+  --color-light-outline-variant: #D1C4BA;
+  --color-light-success: #106D34;
+  --color-light-on-success: #FFFFFF;
+  --color-light-success-container: #9FF6AE;
+  --color-light-on-success-container: #00210A;
+  --color-light-warning: #9B4500;
+  --color-light-on-warning: #FFFFFF;
+  --color-light-warning-container: #FFDBCA;
+  --color-light-on-warning-container: #331200;
+
+  --color-dark-primary: #DAC2AD;
+  --color-dark-on-primary: #3C2E1E;
+  --color-dark-primary-container: #291C0E;
+  --color-dark-on-primary-container: #97836F;
+  --color-dark-secondary: #F0BAAB;
+  --color-dark-on-secondary: #49281D;
+  --color-dark-secondary-container: #633D32;
+  --color-dark-on-secondary-container: #DDA99A;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #17130B;
+  --color-dark-on-background: #EBE1D4;
+  --color-dark-surface: #17130B;
+  --color-dark-surface-dim: #17130B;
+  --color-dark-surface-bright: #3E3830;
+  --color-dark-surface-container-lowest: #120E07;
+  --color-dark-surface-container-low: #1F1B13;
+  --color-dark-surface-container: #241F17;
+  --color-dark-surface-container-high: #2E2921;
+  --color-dark-surface-container-highest: #39342B;
+  --color-dark-on-surface: #EBE1D4;
+  --color-dark-surface-variant: #4E453E;
+  --color-dark-on-surface-variant: #D1C4BA;
+  --color-dark-outline: #9A8F86;
+  --color-dark-outline-variant: #4E453E;
+  --color-dark-success: #84D994;
+  --color-dark-on-success: #003917;
+  --color-dark-success-container: #005224;
+  --color-dark-on-success-container: #9FF6AE;
+  --color-dark-warning: #FFB68E;
+  --color-dark-on-warning: #532200;
+  --color-dark-warning-container: #763300;
+  --color-dark-on-warning-container: #FFDBCA;
+
+  --font-display: "Crimson Pro", Georgia, serif;
+  --font-headline: "Crimson Pro", Georgia, serif;
+  --font-title: "Recursive", system-ui, sans-serif;
+  --font-body: "Recursive", system-ui, sans-serif;
+  --font-label: "Recursive", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #FFF8F2;
+    color: #1F1B13;
+    font-family: "Recursive", system-ui, sans-serif;
+  }
+
+  html.dark {
+    background-color: #17130B;
+    color: #EBE1D4;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
